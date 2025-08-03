@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-image: url(mountain.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.nav{
+    display: grid;
+    font-size: small;
+    grid-template-columns: 1fr 2fr 1fr;
+    padding: 10px;
+    width: 100%;
+}
+.left{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.center a{
+    color: black;
+    text-decoration: none;
+}
+.right{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;  
+}
+.right a{
+    text-decoration: none;
+    padding: 8px 20px;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+.logIn{
+    color: black;
+}
+.signUp{
+    color: white;
+    background-color: black;
+}
+.logIn:hover{
+    background-color: black;
+    color: white;
+}
+.body{
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+p#heading{
+    font-size: 50px;
+    font-weight: 550;
+}
+p#subHeading{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.body a{
+    font-size: 0.9em;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    display: flex;
+    gap: 0.2rem;
+    background: linear-gradient(90deg, rgba(165, 42, 42, 0.18), white);
+    color: black;
+    padding: 8px 16px;
+    border-radius: 30px;
+    box-shadow: 1px 2px 1px rgba(0, 0, 0, 0.187);
+}
+.body a:hover{
+    background: transparent;
+}
+@media (max-width: 600px){
+    .nav{
+        grid-template-columns: 1fr  1fr;
+        font-size: 10px;
+    }
+.left{
+    display: none;
+}
+.center{
+    gap: 1rem;
+    margin-left: 10px;
+}
+.right{
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+.right a{
+    padding: 5px 8px;
+    
+}
+p#heading{
+    font-size: 20px;
+    font-weight: 550;
+}
+p#subHeading{
+    font-size: 8px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.body a{
+    font-size: 0.5em;
+    padding: 4px 8px;
+}
+}
+
+
+@media (min-width: 601px) and (max-width: 920px){
+    .nav{
+        grid-template-columns: 1fr 1fr 1fr;
+        font-size: 10px;
+    }
+
+.center{
+    gap: 1rem;
+    margin-left: 10px;
+}
+.right{
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+.right a{
+    padding: 5px 8px;
+}
+p#heading{
+    font-size: 20px;
+    font-weight: 550;
+}
+p#subHeading{
+    font-size: 8px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.body a{
+    font-size: 0.5em;
+    padding: 4px 8px;
+}
+}
